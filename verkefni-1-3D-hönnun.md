@@ -11,6 +11,6 @@
 
 **Myndir af hönnun**
 
-![vesm1](vesm1/img/a1.png)
+![vesm1](https://github.com/nephrox/vesm1/blob/master/a1.png)
 
 ![img](a2.png)
