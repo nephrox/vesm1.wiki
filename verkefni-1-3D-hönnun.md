@@ -11,4 +11,4 @@
 
 **Myndir af hönnun**
 
-![mynd](4f7c13c1c90b3946892063ad356a2a6b.png)
+![mynd](vesm1/4f7c13c1c90b3946892063ad356a2a6b.png)
