@@ -11,6 +11,6 @@
 
 **Myndir af hönnun**
 
-![vesm1](a1)
+![vesm1](./img/a1.png)
 
-![img](a2)
+![img](/img/a2.png)
