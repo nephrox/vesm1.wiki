@@ -11,6 +11,6 @@
 
 **Myndir af hönnun**
 
-![4f7c13c1c90b3946892063ad356a2a6b.png](/4f7c13c1c90b3946892063ad356a2a6b.png)
+![vesm1](vesm1/4f7c13c1c90b3946892063ad356a2a6b.PNG)
 
-![b2c45ed798ccf887c8a4dadfca96b713.png](b2c45ed798ccf887c8a4dadfca96b713.png)
+![vesm1](b2c45ed798ccf887c8a4dadfca96b713.png)
