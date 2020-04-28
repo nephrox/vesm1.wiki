@@ -20,7 +20,7 @@
 
   1 breytir analog yfir í digital td með því að taka hljóð úr míkrafóni og breytir þeim skilaboðum í gildi það gerir það með því að reikna spennu og straum og breytir því í gildi. adc gerir ráð fyrir því að 5v verður að gildi 1023 t.d
   
-  2 einungis hægt á vissum pinnum sem eru merktir "~" þá vinnur það akkúrat öfugt breytir gildum í spennu og straum
+  2 
 
 .4
 
