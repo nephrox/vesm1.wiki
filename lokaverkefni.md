@@ -48,3 +48,20 @@
   1 
 
   2
+
+allar tengingar og tinkercad teikningar(átti erfitt með að láta github spila video svo setti bara link að youtube þar sem ég uploadaði)
+
+[pushbutton](https://youtu.be/9nxgZyxMfE8)
+
+[pushbutton tinkercad](https://youtu.be/jKGCKxP1I8o)
+
+[Ultrasonic Distance Sensor](https://youtu.be/MsPCUHsNUpE)
+
+[Potentiometer](https://youtu.be/P4w1nvf3Td8)
+
+[Potentiometer tinkkercad](https://youtu.be/V5rsdQC6aYg)
+
+[Light Theremin og Photoresistor](https://youtu.be/kWrQDaAKWzA)
+
+![light thermin og photoresistor tinkercad](https://github.com/nephrox/vesm1/blob/master/lokaverkefni/light.png)
+
