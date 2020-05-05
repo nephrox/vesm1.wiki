@@ -22,7 +22,7 @@
   
   2 
 
-.4
+.4 
 
   1 9600 bits á sekúntu ef þú breytir því þá hækkar það bara td Serial.begin(57600) þá eru það 57600 bits á skúntu "Serial.begin er notað til að stilla samskiptahraða, í bits per second"
 
