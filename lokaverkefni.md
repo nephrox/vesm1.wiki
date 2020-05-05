@@ -1,4 +1,4 @@
-.1
+.1 Skoðaðu Vélbúnaður og blink: Ladyada´s lesson 0, 1 og 2 og svaraðu eftirfarandi spurningum: (4%)
 
   1 það er 5volt og 3volt "regulator" nokkrir resistorar myndi skjóta á að þetta sé eitthverskonar öryggi þannig að brettið deyr ekki bara útaf maður gerði eitthvað vitlaust 
 
@@ -8,7 +8,7 @@
 
   4 pwm er notað til að T.D stjórna birtu frá led eða hraða á mótor og gerir það með því að breyta digital yfir í analog
 
-.2
+.2 Pushbutton (Digital Input) í TinkerCad Projects (4%)
 
   1 það skiptir ekki máli
 
@@ -16,21 +16,21 @@
 
   3 breytta pinna 2 í LOW
 
-.3
+.3 Potentiometer (Analog Input) í TinkerCad Projects (4%)
 
   1 breytir analog yfir í digital td með því að taka hljóð úr míkrafóni og breytir þeim skilaboðum í gildi það gerir það með því að reikna spennu og straum og breytir því í gildi. adc gerir ráð fyrir því að 5v verður að gildi 1023 t.d
   
   2 
 
-.4 
+.4 Using the Serial Monitor í TinkerCad Projects (4%)
 
   1 9600 bits á sekúntu ef þú breytir því þá hækkar það bara td Serial.begin(57600) þá eru það 57600 bits á skúntu "Serial.begin er notað til að stilla samskiptahraða, í bits per second"
 
-.5
+.5 Photoresistor (Analog Input) í TinkerCad Projects (4%)
 
  1 útaf því að 0-255 er bara fyrir 8 bit PWM timer (analogWrite) sem er notað á arduino. 0-1023 er fyrir 10 bit analogRead
 
-.6
+.6 Ultrasonic Distance Sensor í TinkerCad Projects (5%)
 
   1// inches = microsecondsToInches(duration);
   cm = microsecondsToCentimeters(duration);
@@ -43,7 +43,7 @@
 
   2 t.d ef gildið er HIGH pulsln() bíður eftir að pin fer frá LOW yfir í HIGH startar timing bíður svo eftir að pin verður LOW aftur og stoppar timing skilar svo lengd púlsins í microsekúntum eða gefst upp og skilar 0. timeout er fjöldi microsekúntna sem það tekur fyrir púlsin til að byrja default er 1 sekúnta
 
-.7
+.7 Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects (5%)
 
   1 
 
