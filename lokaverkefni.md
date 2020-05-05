@@ -45,9 +45,11 @@
 
 .7 Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects (5%)
 
-  1 
+  1 er  brot  af  einu "period" sem "sgnal" eða kerfi er virkt.
+    formúla D=pw x 100%    D=duty cycle pw="pulse width" T= is the total period of the signal.
+              T
 
-  2
+  2 hertz er fjöldi bylgja sem fara frammhjá á sekúntu
 
 allar tengingar og tinkercad teikningar(átti erfitt með að láta github spila video svo setti bara link að youtube þar sem ég uploadaði)
 
